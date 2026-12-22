@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>С Днём Рождения, Даша! ✨</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="confetti"></canvas>
+
+<!-- ЭКРАН 1: КОНВЕРТ -->
+<div id="intro-screen">
+    <div class="envelope-btn" onclick="openCard()">
+        <span class="envelope-icon">💌</span>
+        <h2>Даша, тебе секретное послание</h2>
+        <p class="hint">Нажми, чтобы открыть</p>
+    </div>
+</div>
+
+<!-- ЭКРАН 2: ОСНОВНОЙ САЙТ -->
+<main class="container" id="main-content">
+    <header class="hero">
+        <span class="tag">Твой главный день ✨</span>
+        <div class="avatar-ring">
+            <div class="avatar">👑</div>
+        </div>
+        <h1>С Днём Рождения, <span id="friend-name">Даша</span>!</h1>
+        <p class="lead">
+            Ты — человек-праздник, с которым любой обычный день превращается в приключение. 
+            Пусть этот год принесёт тебе безумную любовь, лёгкие деньги, спонтанные путешествия и исполнение всего, о чём ты мечтаешь!
+        </p>
+    </header>
+
+    <section class="cake-section">
+        <h2>Загадай желание и задуй свечи</h2>
+        <p class="cake-hint">Нажми на каждую свечку, чтобы погасить огонь</p>
+        <div class="candles">
+            <div class="candle" onclick="blowCandle(this)"><div class="flame"></div></div>
+            <div class="candle" onclick="blowCandle(this)"><div class="flame"></div></div>
+            <div class="candle" onclick="blowCandle(this)"><div class="flame"></div></div>
+        </div>
+        <div class="cake-base"></div>
+        <div id="wish-status"></div>
+    </section>
+
+    <h2 class="grid-title">3 факта о тебе (нажми на карточки)</h2>
+    <div class="cards-grid">
+        <div class="flip-card" onclick="this.classList.toggle('flipped')">
+            <div class="flip-inner">
+                <div class="flip-front">
+                    <span>🔥</span>
+                    <strong>Факт №1</strong>
+                    <small>Нажми</small>
+                </div>
+                <div class="flip-back">
+                    Твоя энергия и чувство юмора спасают в любой непонятной ситуации
+                </div>
+            </div>
+        </div>
+
+        <div class="flip-card" onclick="this.classList.toggle('flipped')">
+            <div class="flip-inner">
+                <div class="flip-front">
+                    <span>💎</span>
+                    <strong>Факт №2</strong>
+                    <small>Нажми</small>
+                </div>
+                <div class="flip-back">
+                    Ты умеешь поддержать так, как не умеет больше никто в этом мире
+                </div>
+            </div>
+        </div>
+
+        <div class="flip-card" onclick="this.classList.toggle('flipped')">
+            <div class="flip-inner">
+                <div class="flip-front">
+                    <span>🚀</span>
+                    <strong>Факт №3</strong>
+                    <small>Нажми</small>
+                </div>
+                <div class="flip-back">
+                    Впереди у тебя самый яркий год — я в этом ни секунды не сомневаюсь!
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section class="gift-box">
+        <button class="btn-main" onclick="showGift()">Главное пожелание ✨</button>
+        <div class="coupon" id="coupon">
+            <h3>💫 Пусть всё сбудется</h3>
+            <p>Желаю, чтобы каждый твой день начинался с улыбки, рядом всегда были искренние и любящие люди, а любые самые смелые мечты легко становились реальностью. Будь счастлива, Даш!</p>
+        </div>
+    </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
